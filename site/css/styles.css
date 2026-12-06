@@ -282,3 +282,18 @@ td { vertical-align: top; }
 .reset-foot { color: var(--ink-soft); font-size: var(--step--1); margin: 1.5rem 0 0; }
 .reset-back { margin-top: 1.25rem; }
 #reset-status a { color: inherit; font-weight: 600; }
+
+/* ---------- Hidden Spring logo in the header ---------- */
+/* The HOA name stays in the link as text for screen readers and search engines; the logo image shows instead. */
+.brand {
+  display: block;
+  width: 312px; height: 88px;
+  background: url("../assets/hidden-spring-logo.png") left center / contain no-repeat;
+  color: transparent; overflow: hidden; white-space: nowrap; text-indent: 100%;
+  font-size: 0;
+}
+.brand:hover { color: transparent; opacity: .92; }
+.site-header .wrap { padding-block: .6rem; }
+@media (max-width: 820px) {
+  .brand { width: 198px; height: 56px; background-image: url("../assets/hidden-spring-logo-sm.png"); }
+}
